@@ -1,0 +1,407 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:21.48,0:00:27.20,Default,,0,0,0,,♪
+Dialogue: 0,0:00:28.12,0:00:29.44,Default,,0,0,0,,Dad!
+Dialogue: 0,0:00:30.64,0:00:32.08,Default,,0,0,0,,You're on your feet again.
+Dialogue: 0,0:00:32.20,0:00:33.44,Default,,0,0,0,,Thanks to your sister.
+Dialogue: 0,0:00:33.52,0:00:35.00,Default,,0,0,0,,I'm in no shape to fight,
+Dialogue: 0,0:00:35.16,0:00:36.92,Default,,0,0,0,,but maybe there is some way\NI could help.
+Dialogue: 0,0:00:37.04,0:00:38.16,Default,,0,0,0,,Everything's going smoothly,
+Dialogue: 0,0:00:38.28,0:00:40.08,Default,,0,0,0,,and the eclipse hasn't even\Nkicked in yet.
+Dialogue: 0,0:00:40.20,0:00:42.52,Default,,0,0,0,,Let's hope\Nour luck holds out.
+Dialogue: 0,0:00:42.64,0:00:44.48,Default,,0,0,0,,Katara, you seem distracted.
+Dialogue: 0,0:00:44.76,0:00:46.24,Default,,0,0,0,,Is something wrong?
+Dialogue: 0,0:00:46.36,0:00:47.32,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:00:47.44,0:00:49.92,Default,,0,0,0,,Is that--is that Aang?
+Dialogue: 0,0:00:50.04,0:00:51.20,Default,,0,0,0,,What?
+Dialogue: 0,0:00:51.32,0:00:53.56,Default,,0,0,0,,♪
+Dialogue: 0,0:00:53.68,0:00:55.12,Default,,0,0,0,,Please tell you're here\Nbecause the Fire Lord
+Dialogue: 0,0:00:55.24,0:00:56.20,Default,,0,0,0,,turned out to be a big wimp,
+Dialogue: 0,0:00:56.28,0:00:58.32,Default,,0,0,0,,and you didn't even need\Nthe eclipse to take him down?
+Dialogue: 0,0:00:58.60,0:00:59.84,Default,,0,0,0,,He wasn't home.
+Dialogue: 0,0:01:00.08,0:01:01.52,Default,,0,0,0,,No one was.
+Dialogue: 0,0:01:01.60,0:01:04.80,Default,,0,0,0,,The entire palace city\Nis abandoned.
+Dialogue: 0,0:01:04.88,0:01:06.00,Default,,0,0,0,,They knew.
+Dialogue: 0,0:01:06.08,0:01:07.24,Default,,0,0,0,,It's over.
+Dialogue: 0,0:01:07.32,0:01:09.32,Default,,0,0,0,,The Fire Lord\Nis probably long gone.
+Dialogue: 0,0:01:09.44,0:01:11.04,Default,,0,0,0,,Far away on some remote island
+Dialogue: 0,0:01:11.16,0:01:12.88,Default,,0,0,0,,where he'll be safe\Nduring the eclipse.
+Dialogue: 0,0:01:13.24,0:01:14.48,Default,,0,0,0,,No.
+Dialogue: 0,0:01:14.60,0:01:16.40,Default,,0,0,0,,My instincts tell me\Nhe wouldn't go too far.
+Dialogue: 0,0:01:16.60,0:01:17.92,Default,,0,0,0,,He would have a secret bunker.
+Dialogue: 0,0:01:18.04,0:01:20.04,Default,,0,0,0,,Somewhere he could go, and it'll\Nbe safe during a siege,
+Dialogue: 0,0:01:20.16,0:01:22.08,Default,,0,0,0,,but still be close enough\Nto lead his nation.
+Dialogue: 0,0:01:22.20,0:01:23.76,Default,,0,0,0,,If it's\Nan underground secret bunker
+Dialogue: 0,0:01:23.88,0:01:26.76,Default,,0,0,0,,we're looking for,\NI'm just the girl to find it.
+Dialogue: 0,0:01:26.84,0:01:28.56,Default,,0,0,0,,The Mechanist gave me\Nthis timing device.
+Dialogue: 0,0:01:28.68,0:01:29.92,Default,,0,0,0,,It looks like we've got about\Nten minutes
+Dialogue: 0,0:01:30.04,0:01:31.16,Default,,0,0,0,,until the full eclipse.
+Dialogue: 0,0:01:31.28,0:01:32.96,Default,,0,0,0,,Ten minutes to find\Nthe Fire Lord.
+Dialogue: 0,0:01:33.08,0:01:34.40,Default,,0,0,0,,We can still do this.
+Dialogue: 0,0:01:34.52,0:01:36.04,Default,,0,0,0,,We can still win the day.
+Dialogue: 0,0:01:36.12,0:01:37.08,Default,,0,0,0,,Wait.
+Dialogue: 0,0:01:37.16,0:01:39.52,Default,,0,0,0,,If they knew we were coming,\Nit could all be a trap.
+Dialogue: 0,0:01:39.60,0:01:41.56,Default,,0,0,0,,Maybe we should use the time\Nwe have left to make sure
+Dialogue: 0,0:01:41.64,0:01:43.60,Default,,0,0,0,,we all get out of here safely.
+Dialogue: 0,0:01:43.72,0:01:45.40,Default,,0,0,0,,Everyone who's here today\Ncame prepared
+Dialogue: 0,0:01:45.52,0:01:47.72,Default,,0,0,0,,to risk everything\Nfor this mission.
+Dialogue: 0,0:01:47.84,0:01:49.52,Default,,0,0,0,,They know what's at stake.
+Dialogue: 0,0:01:49.64,0:01:52.40,Default,,0,0,0,,If there's still a chance\Nand there's still hope,
+Dialogue: 0,0:01:52.52,0:01:54.48,Default,,0,0,0,,I think they would\Nwant Aang to go for it.
+Dialogue: 0,0:01:54.60,0:01:55.72,Default,,0,0,0,,What do you think?
+Dialogue: 0,0:01:55.84,0:01:57.16,Default,,0,0,0,,You're the one\Nwho has to face the Fire Lord.
+Dialogue: 0,0:01:57.56,0:01:59.16,Default,,0,0,0,,Whatever you decide,\NI'm with you.
+Dialogue: 0,0:01:59.28,0:02:02.40,Default,,0,0,0,,♪
+Dialogue: 0,0:02:02.52,0:02:05.20,Default,,0,0,0,,I've got to try.
+Dialogue: 0,0:02:07.56,0:02:10.36,Default,,0,0,0,,♪
+Dialogue: 0,0:02:10.44,0:02:12.00,Default,,0,0,0,,Do you feel\Nanything down there?
+Dialogue: 0,0:02:12.32,0:02:13.32,Default,,0,0,0,,Yep.
+Dialogue: 0,0:02:13.44,0:02:14.48,Default,,0,0,0,,There are natural tunnels\Ncrisscrossing
+Dialogue: 0,0:02:14.60,0:02:16.20,Default,,0,0,0,,through the inside\Nof the volcano.
+Dialogue: 0,0:02:16.32,0:02:17.28,Default,,0,0,0,,Anything else?
+Dialogue: 0,0:02:17.40,0:02:18.72,Default,,0,0,0,,Is there a structure somewhere?
+Dialogue: 0,0:02:21.24,0:02:23.64,Default,,0,0,0,,There's something big, dense,\Nand made of metal
+Dialogue: 0,0:02:23.76,0:02:25.44,Default,,0,0,0,,deep in the heart\Nof the volcano.
+Dialogue: 0,0:02:25.56,0:02:27.20,Default,,0,0,0,,Sounds like\Na secret bunker to me.
+Dialogue: 0,0:02:31.12,0:02:32.28,Default,,0,0,0,,Stay safe.
+Dialogue: 0,0:02:32.40,0:02:33.80,Default,,0,0,0,,We'll be back soon.
+Dialogue: 0,0:02:36.20,0:02:37.48,Default,,0,0,0,,This way!\NThat one's a dead end.
+Dialogue: 0,0:02:37.60,0:02:39.20,Default,,0,0,0,,What would we do without you?
+Dialogue: 0,0:02:39.32,0:02:41.04,Default,,0,0,0,,Perish and burn in hot magma.
+Dialogue: 0,0:02:41.16,0:02:42.36,Default,,0,0,0,,Yeah, pretty much.
+Dialogue: 0,0:02:45.92,0:02:47.56,Default,,0,0,0,,The tunnel continues\Non the other side
+Dialogue: 0,0:02:47.68,0:02:49.20,Default,,0,0,0,,and it leads\Nright to the bunker.
+Dialogue: 0,0:02:49.32,0:02:51.04,Default,,0,0,0,,We'll have to be\Nfast but careful.
+Dialogue: 0,0:02:52.68,0:02:53.96,Default,,0,0,0,,How was that careful?
+Dialogue: 0,0:02:54.08,0:02:55.12,Default,,0,0,0,,I was wrong.
+Dialogue: 0,0:02:55.24,0:02:57.28,Default,,0,0,0,,We need to be fast,\Ncareful, and lucky.
+Dialogue: 0,0:02:57.40,0:02:59.44,Default,,0,0,0,,♪
+Dialogue: 0,0:03:03.96,0:03:05.08,Default,,0,0,0,,There's no floor!
+Dialogue: 0,0:03:05.20,0:03:07.56,Default,,0,0,0,,It's just a river of lava.
+Dialogue: 0,0:03:07.64,0:03:09.92,Default,,0,0,0,,Climb aboard\Nand hold on tight.
+Dialogue: 0,0:03:12.04,0:03:16.36,Default,,0,0,0,,♪
+Dialogue: 0,0:03:23.48,0:03:25.04,Default,,0,0,0,,That's some door!
+Dialogue: 0,0:03:25.16,0:03:28.40,Default,,0,0,0,,♪
+Dialogue: 0,0:03:29.76,0:03:31.04,Default,,0,0,0,,Not a problem.
+Dialogue: 0,0:03:31.16,0:03:32.28,Default,,0,0,0,,♪
+Dialogue: 0,0:03:34.08,0:03:36.52,Default,,0,0,0,,♪
+Dialogue: 0,0:03:40.56,0:03:43.40,Default,,0,0,0,,I am so glad we\Nadded you to the group.
+Dialogue: 0,0:03:43.48,0:03:47.32,Default,,0,0,0,,♪
+Dialogue: 0,0:04:01.16,0:04:05.48,Default,,0,0,0,,♪
+Dialogue: 0,0:04:05.56,0:04:06.60,Default,,0,0,0,,Retreat!
+Dialogue: 0,0:04:06.68,0:04:08.60,Default,,0,0,0,,Everyone move to the secondary\Ndefensive position!
+Dialogue: 0,0:04:08.68,0:04:09.80,Default,,0,0,0,,Retreat!
+Dialogue: 0,0:04:10.00,0:04:12.36,Default,,0,0,0,,♪
+Dialogue: 0,0:04:13.04,0:04:15.12,Default,,0,0,0,,The eclipse\Nis only minutes away.
+Dialogue: 0,0:04:15.20,0:04:18.16,Default,,0,0,0,,We should be able to make it up\Nthe hill by the time it starts
+Dialogue: 0,0:04:18.24,0:04:21.32,Default,,0,0,0,,and secure the entire palace\Nby the time it's finished!
+Dialogue: 0,0:04:25.00,0:04:26.60,Default,,0,0,0,,We can wait here if you want.
+Dialogue: 0,0:04:26.68,0:04:29.28,Default,,0,0,0,,No. I want to press forward\Nwith the others.
+Dialogue: 0,0:04:37.72,0:04:40.16,Default,,0,0,0,,♪
+Dialogue: 0,0:04:40.24,0:04:42.16,Default,,0,0,0,,The Fire Lord's chamber\Nis that way down the hall
+Dialogue: 0,0:04:42.24,0:04:45.00,Default,,0,0,0,,to the left and up the stairs.\NYou can't miss it.
+Dialogue: 0,0:04:45.12,0:04:46.48,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:04:54.04,0:04:56.56,Default,,0,0,0,,♪
+Dialogue: 0,0:04:56.64,0:04:58.64,Default,,0,0,0,,Only 30 seconds\Nuntil the total eclipse.
+Dialogue: 0,0:04:58.76,0:05:02.44,Default,,0,0,0,,♪
+Dialogue: 0,0:05:04.84,0:05:06.08,Default,,0,0,0,,I'm ready.
+Dialogue: 0,0:05:06.16,0:05:08.88,Default,,0,0,0,,I'm ready to face the Fire Lord.
+Dialogue: 0,0:05:12.00,0:05:14.24,Default,,0,0,0,,So, you are alive after all.
+Dialogue: 0,0:05:14.32,0:05:16.40,Default,,0,0,0,,♪
+Dialogue: 0,0:05:16.48,0:05:18.32,Default,,0,0,0,,I had a hunch\Nthat you survived.
+Dialogue: 0,0:05:18.40,0:05:19.44,Default,,0,0,0,,But it doesn't matter,
+Dialogue: 0,0:05:19.56,0:05:21.48,Default,,0,0,0,,I've known about the invasion\Nfor months.
+Dialogue: 0,0:05:21.64,0:05:25.52,Default,,0,0,0,,♪
+Dialogue: 0,0:05:27.00,0:05:28.40,Default,,0,0,0,,I'm ready to face you.
+Dialogue: 0,0:05:28.64,0:05:32.88,Default,,0,0,0,,♪
+Dialogue: 0,0:05:33.04,0:05:35.80,Default,,0,0,0,,Prince Zuko,\Nwhat are you doing here?
+Dialogue: 0,0:05:36.20,0:05:45.20,Default,,0,0,0,,♪
+Dialogue: 0,0:05:50.36,0:05:52.36,Default,,0,0,0,,The eclipse is starting!
+Dialogue: 0,0:05:52.48,0:05:54.08,Default,,0,0,0,,Put on your eclipse glasses.
+Dialogue: 0,0:05:54.20,0:05:59.04,Default,,0,0,0,,♪
+Dialogue: 0,0:06:06.56,0:06:08.68,Default,,0,0,0,,Why are you here?
+Dialogue: 0,0:06:08.80,0:06:10.40,Default,,0,0,0,,I'm here to tell the truth.
+Dialogue: 0,0:06:10.52,0:06:13.92,Default,,0,0,0,,Telling the truth\Nduring the middle of an eclipse.
+Dialogue: 0,0:06:14.04,0:06:15.88,Default,,0,0,0,,This should be interesting.
+Dialogue: 0,0:06:21.20,0:06:23.00,Default,,0,0,0,,First of all, in Ba Sing Se,
+Dialogue: 0,0:06:23.12,0:06:26.24,Default,,0,0,0,,it was Azula who took down\Nthe Avatar, not me.
+Dialogue: 0,0:06:26.36,0:06:28.40,Default,,0,0,0,,Why would she\Nlie to me about that?
+Dialogue: 0,0:06:28.52,0:06:30.20,Default,,0,0,0,,Because the Avatar\Nis not dead.
+Dialogue: 0,0:06:30.32,0:06:31.52,Default,,0,0,0,,He survived.
+Dialogue: 0,0:06:31.64,0:06:32.84,Default,,0,0,0,,What?
+Dialogue: 0,0:06:32.96,0:06:34.96,Default,,0,0,0,,In fact, he's probably\Nis leading this invasion.
+Dialogue: 0,0:06:35.08,0:06:36.60,Default,,0,0,0,,He could be on us right now.
+Dialogue: 0,0:06:36.72,0:06:37.96,Default,,0,0,0,,Get out!
+Dialogue: 0,0:06:38.04,0:06:40.56,Default,,0,0,0,,Get out of my sight right now\Nif you know what's good for you.
+Dialogue: 0,0:06:40.68,0:06:41.68,Default,,0,0,0,,That's another thing.
+Dialogue: 0,0:06:41.80,0:06:43.88,Default,,0,0,0,,I'm not taking orders\Nfrom you anymore.
+Dialogue: 0,0:06:44.00,0:06:45.92,Default,,0,0,0,,You will obey me
+Dialogue: 0,0:06:46.04,0:06:48.96,Default,,0,0,0,,or this defiant breath\Nwill be your last!
+Dialogue: 0,0:06:50.88,0:06:52.32,Default,,0,0,0,,Think again!
+Dialogue: 0,0:06:52.44,0:06:55.20,Default,,0,0,0,,I am going to speak my mind,\Nand you are going to listen!
+Dialogue: 0,0:06:55.32,0:06:57.64,Default,,0,0,0,,♪
+Dialogue: 0,0:06:57.76,0:06:58.80,Default,,0,0,0,,Where is he?
+Dialogue: 0,0:06:58.92,0:07:00.88,Default,,0,0,0,,Where is the Fire Lord?
+Dialogue: 0,0:07:01.00,0:07:03.00,Default,,0,0,0,,You mean I'm not\Ngood enough for you?
+Dialogue: 0,0:07:03.12,0:07:05.24,Default,,0,0,0,,You're hurting my feelings.
+Dialogue: 0,0:07:05.36,0:07:08.00,Default,,0,0,0,,Stop wasting our time\Nand give us the information.
+Dialogue: 0,0:07:08.12,0:07:10.80,Default,,0,0,0,,You're powerless right now, so\Nyou're in no position to refuse.
+Dialogue: 0,0:07:10.92,0:07:12.40,Default,,0,0,0,,And stick to the truth.
+Dialogue: 0,0:07:12.52,0:07:14.60,Default,,0,0,0,,I'll be able to tell\Nif you're lying.
+Dialogue: 0,0:07:14.72,0:07:15.76,Default,,0,0,0,,Are you sure?
+Dialogue: 0,0:07:15.88,0:07:18.08,Default,,0,0,0,,I'm a pretty good liar.
+Dialogue: 0,0:07:18.20,0:07:20.84,Default,,0,0,0,,I am a 400-foot-tall\Npurple platypus bear
+Dialogue: 0,0:07:20.96,0:07:24.36,Default,,0,0,0,,with pink horns\Nand silver wings.
+Dialogue: 0,0:07:24.48,0:07:25.84,Default,,0,0,0,,Okay, you're good, I admit it.
+Dialogue: 0,0:07:28.84,0:07:31.36,Default,,0,0,0,,But you really ought to consider\Ntelling the truth anyway.
+Dialogue: 0,0:07:31.48,0:07:33.96,Default,,0,0,0,,♪
+Dialogue: 0,0:07:38.88,0:07:41.88,Default,,0,0,0,,When I left Ba Sing Se,\NI brought home some souvenirs.
+Dialogue: 0,0:07:42.04,0:07:43.84,Default,,0,0,0,,♪
+Dialogue: 0,0:07:43.96,0:07:45.44,Default,,0,0,0,,Dai Li agents.
+Dialogue: 0,0:07:45.56,0:07:49.76,Default,,0,0,0,,♪
+Dialogue: 0,0:07:58.88,0:08:00.60,Default,,0,0,0,,Surround the periphery!
+Dialogue: 0,0:08:00.84,0:08:03.96,Default,,0,0,0,,We have to secure the palace\Nby the time the eclipse is over.
+Dialogue: 0,0:08:04.08,0:08:07.04,Default,,0,0,0,,Otherwise, we'll be in\Nfor the fight of our lives.
+Dialogue: 0,0:08:11.64,0:08:12.84,Default,,0,0,0,,Stop!
+Dialogue: 0,0:08:12.96,0:08:15.08,Default,,0,0,0,,Surrender peacefully,\Nand we won't harm you.
+Dialogue: 0,0:08:15.40,0:08:16.80,Default,,0,0,0,,We'll never surrender.
+Dialogue: 0,0:08:16.92,0:08:20.76,Default,,0,0,0,,♪
+Dialogue: 0,0:08:21.88,0:08:23.36,Default,,0,0,0,,Er, okay, we surrender.
+Dialogue: 0,0:08:23.48,0:08:25.48,Default,,0,0,0,,♪
+Dialogue: 0,0:08:25.60,0:08:26.60,Default,,0,0,0,,There it is.
+Dialogue: 0,0:08:26.72,0:08:28.60,Default,,0,0,0,,The Fire Nation royal palace.
+Dialogue: 0,0:08:28.72,0:08:30.28,Default,,0,0,0,,We've come so far.
+Dialogue: 0,0:08:30.40,0:08:31.80,Default,,0,0,0,,It's not over yet.
+Dialogue: 0,0:08:31.92,0:08:34.64,Default,,0,0,0,,♪
+Dialogue: 0,0:08:34.76,0:08:36.24,Default,,0,0,0,,For so long, all I wanted
+Dialogue: 0,0:08:36.36,0:08:38.76,Default,,0,0,0,,was for you to love me,\Nto accept me.
+Dialogue: 0,0:08:38.88,0:08:40.60,Default,,0,0,0,,I thought it was my honor\Nthat I wanted.
+Dialogue: 0,0:08:40.72,0:08:43.88,Default,,0,0,0,,But really, I was just\Ntrying to please you.
+Dialogue: 0,0:08:44.00,0:08:48.44,Default,,0,0,0,,You, my father, who banished me\Njust for talking out of turn.
+Dialogue: 0,0:08:48.56,0:08:51.52,Default,,0,0,0,,My father, who challenged me--\Na 13-year-old boy--
+Dialogue: 0,0:08:51.64,0:08:53.00,Default,,0,0,0,,to an Agni Kai.
+Dialogue: 0,0:08:53.12,0:08:55.88,Default,,0,0,0,,How can you possibly\Njustify a duel with a child?
+Dialogue: 0,0:08:56.00,0:08:57.68,Default,,0,0,0,,It was to teach you respect.
+Dialogue: 0,0:08:57.80,0:08:58.80,Default,,0,0,0,,It was cruel!
+Dialogue: 0,0:08:58.92,0:08:59.96,Default,,0,0,0,,And it was wrong!
+Dialogue: 0,0:09:00.08,0:09:01.56,Default,,0,0,0,,Then you've learned nothing.
+Dialogue: 0,0:09:01.68,0:09:04.20,Default,,0,0,0,,No, I've learnt everything!
+Dialogue: 0,0:09:04.32,0:09:06.40,Default,,0,0,0,,And I had to learn it on my own.
+Dialogue: 0,0:09:06.52,0:09:08.44,Default,,0,0,0,,Growing up, we were taught\Nthat the Fire Nation
+Dialogue: 0,0:09:08.56,0:09:10.84,Default,,0,0,0,,was the greatest civilization\Nin history.
+Dialogue: 0,0:09:10.96,0:09:13.52,Default,,0,0,0,,And somehow, the war was our way\Nof sharing our greatness
+Dialogue: 0,0:09:13.64,0:09:15.60,Default,,0,0,0,,with the rest of the world.
+Dialogue: 0,0:09:15.72,0:09:18.00,Default,,0,0,0,,What an amazing lie that was.
+Dialogue: 0,0:09:18.12,0:09:21.00,Default,,0,0,0,,The people of the world are\Nterrified by the Fire Nation!
+Dialogue: 0,0:09:21.12,0:09:23.64,Default,,0,0,0,,They don't see our greatness,\Nthey hate us!
+Dialogue: 0,0:09:23.76,0:09:24.96,Default,,0,0,0,,And we deserve it.
+Dialogue: 0,0:09:25.08,0:09:27.52,Default,,0,0,0,,We've created an era\Nof fear in the world.
+Dialogue: 0,0:09:27.64,0:09:30.40,Default,,0,0,0,,And if we don't want the world\Nto destroy itself,
+Dialogue: 0,0:09:30.52,0:09:34.88,Default,,0,0,0,,we need to replace it with\Nan era of peace and kindness.
+Dialogue: 0,0:09:37.16,0:09:39.68,Default,,0,0,0,,Your Uncle has gotten to you,\Nhasn't he?
+Dialogue: 0,0:09:41.24,0:09:43.60,Default,,0,0,0,,Yes. He has.
+Dialogue: 0,0:09:48.92,0:09:52.08,Default,,0,0,0,,♪
+Dialogue: 0,0:09:56.88,0:10:01.04,Default,,0,0,0,,♪
+Dialogue: 0,0:10:27.80,0:10:50.36,Default,,0,0,0,,♪
+Dialogue: 0,0:11:03.88,0:11:04.96,Default,,0,0,0,,I can't pin her down.
+Dialogue: 0,0:11:05.08,0:11:06.40,Default,,0,0,0,,She's too quick.
+Dialogue: 0,0:11:06.52,0:11:10.68,Default,,0,0,0,,♪
+Dialogue: 0,0:11:20.52,0:11:23.40,Default,,0,0,0,,Wait! Aang, Toph,\Nstop attacking.
+Dialogue: 0,0:11:23.52,0:11:24.60,Default,,0,0,0,,Don't you see what she's doing?
+Dialogue: 0,0:11:24.72,0:11:26.08,Default,,0,0,0,,She's just playing with us.
+Dialogue: 0,0:11:26.20,0:11:28.04,Default,,0,0,0,,She's not even trying\Nto win this fight!
+Dialogue: 0,0:11:28.16,0:11:30.76,Default,,0,0,0,,Not true, I'm\Ngiving it my all.
+Dialogue: 0,0:11:30.88,0:11:33.24,Default,,0,0,0,,You're trying to keep us here\Nand waste all our time!
+Dialogue: 0,0:11:33.36,0:11:34.44,Default,,0,0,0,,Um, right.
+Dialogue: 0,0:11:34.56,0:11:36.40,Default,,0,0,0,,I think your friend\Njust said that, genius.
+Dialogue: 0,0:11:36.52,0:11:37.68,Default,,0,0,0,,And since you can't see,
+Dialogue: 0,0:11:37.80,0:11:40.52,Default,,0,0,0,,I should tell you\NI'm rolling my eyes.
+Dialogue: 0,0:11:40.64,0:11:42.20,Default,,0,0,0,,I'll roll your whole head!
+Dialogue: 0,0:11:42.32,0:11:43.88,Default,,0,0,0,,She's just baiting you again.
+Dialogue: 0,0:11:44.00,0:11:45.48,Default,,0,0,0,,Okay, so what do we do?
+Dialogue: 0,0:11:45.60,0:11:46.92,Default,,0,0,0,,Just ignore her?
+Dialogue: 0,0:11:47.04,0:11:49.40,Default,,0,0,0,,We don't have a choice,\Nwe just have to get out of here
+Dialogue: 0,0:11:49.52,0:11:52.20,Default,,0,0,0,,and find the Fire Lord\Non our own somehow.
+Dialogue: 0,0:11:52.28,0:11:53.28,Default,,0,0,0,,It's a trap.
+Dialogue: 0,0:11:53.40,0:11:54.96,Default,,0,0,0,,Don't say I didn't warn you.
+Dialogue: 0,0:11:55.08,0:11:56.88,Default,,0,0,0,,Ignore!
+Dialogue: 0,0:11:57.00,0:11:59.36,Default,,0,0,0,,So, Sokka's your name, right?
+Dialogue: 0,0:11:59.48,0:12:02.92,Default,,0,0,0,,My favorite prisoner used\Nto mention you all the time.
+Dialogue: 0,0:12:03.04,0:12:05.32,Default,,0,0,0,,She was convinced that you were\Ngoing to come rescue her.
+Dialogue: 0,0:12:05.44,0:12:09.28,Default,,0,0,0,,Of course, you never came,\Nand she gave up on you.
+Dialogue: 0,0:12:12.48,0:12:13.84,Default,,0,0,0,,Come and get it.
+Dialogue: 0,0:12:13.96,0:12:17.28,Default,,0,0,0,,♪
+Dialogue: 0,0:12:20.00,0:12:22.88,Default,,0,0,0,,Where is Suki?
+Dialogue: 0,0:12:24.44,0:12:26.68,Default,,0,0,0,,After I leave here today,\NI'm going to free Uncle Iroh
+Dialogue: 0,0:12:26.80,0:12:27.84,Default,,0,0,0,,from his prison.
+Dialogue: 0,0:12:27.96,0:12:29.88,Default,,0,0,0,,And I'm going to beg\Nfor his forgiveness.
+Dialogue: 0,0:12:30.00,0:12:32.04,Default,,0,0,0,,He is the one who has been\Na real father to me.
+Dialogue: 0,0:12:32.16,0:12:34.56,Default,,0,0,0,,That's just beautiful.
+Dialogue: 0,0:12:34.68,0:12:38.00,Default,,0,0,0,,Maybe he can pass down to you\Nthe ways of tea and failure.
+Dialogue: 0,0:12:38.12,0:12:40.12,Default,,0,0,0,,But I've come to an even more\Nimportant decision.
+Dialogue: 0,0:12:41.68,0:12:43.44,Default,,0,0,0,,I'm going to join the Avatar.
+Dialogue: 0,0:12:43.56,0:12:45.20,Default,,0,0,0,,And I'm going to help him\Ndefeat you.
+Dialogue: 0,0:12:45.32,0:12:46.64,Default,,0,0,0,,Really?
+Dialogue: 0,0:12:46.76,0:12:48.88,Default,,0,0,0,,Since you're\Na full-blown traitor now,
+Dialogue: 0,0:12:49.00,0:12:51.04,Default,,0,0,0,,and you want me gone, why wait?
+Dialogue: 0,0:12:51.16,0:12:54.04,Default,,0,0,0,,I'm powerless,\Nyou've got your swords,
+Dialogue: 0,0:12:54.16,0:12:56.04,Default,,0,0,0,,why don't you just do it now?
+Dialogue: 0,0:12:56.16,0:12:58.04,Default,,0,0,0,,Because I know\Nmy own destiny.
+Dialogue: 0,0:12:58.16,0:13:00.76,Default,,0,0,0,,Taking you down\Nis the Avatar's destiny.
+Dialogue: 0,0:13:02.52,0:13:04.16,Default,,0,0,0,,Goodbye.
+Dialogue: 0,0:13:04.28,0:13:06.24,Default,,0,0,0,,Coward! You think\Nyou're brave enough to face me,
+Dialogue: 0,0:13:06.36,0:13:08.40,Default,,0,0,0,,but you'll only do it\Nduring the eclipse.
+Dialogue: 0,0:13:08.52,0:13:10.12,Default,,0,0,0,,If you have any real courage,
+Dialogue: 0,0:13:10.24,0:13:12.92,Default,,0,0,0,,you'll stick around\Nuntil the Sun comes out.
+Dialogue: 0,0:13:13.04,0:13:16.12,Default,,0,0,0,,Don't you want to know\Nwhat happened to your mother?
+Dialogue: 0,0:13:16.24,0:13:18.88,Default,,0,0,0,,♪
+Dialogue: 0,0:13:28.84,0:13:30.48,Default,,0,0,0,,What happened that night?
+Dialogue: 0,0:13:30.60,0:13:33.92,Default,,0,0,0,,My father--Fire Lord Azulon--\Nhad commanded me
+Dialogue: 0,0:13:34.04,0:13:38.16,Default,,0,0,0,,to do the unthinkable to you,\Nmy own son.
+Dialogue: 0,0:13:38.28,0:13:40.12,Default,,0,0,0,,And I was going to do it.
+Dialogue: 0,0:13:40.24,0:13:41.48,Default,,0,0,0,,Your Mother found out
+Dialogue: 0,0:13:41.60,0:13:44.52,Default,,0,0,0,,and swore she would\Nprotect you at any cost.
+Dialogue: 0,0:13:44.64,0:13:47.92,Default,,0,0,0,,She knew I wanted the throne,\Nand she proposed a plan.
+Dialogue: 0,0:13:48.04,0:13:51.20,Default,,0,0,0,,A plan in which I would become\NFire Lord
+Dialogue: 0,0:13:51.32,0:13:54.56,Default,,0,0,0,,and your life would be spared.
+Dialogue: 0,0:13:54.68,0:13:56.72,Default,,0,0,0,,Where's Suki?
+Dialogue: 0,0:13:56.84,0:13:58.16,Default,,0,0,0,,Answer me!
+Dialogue: 0,0:13:58.28,0:14:01.44,Default,,0,0,0,,Sokka, she won't talk.
+Dialogue: 0,0:14:01.56,0:14:03.16,Default,,0,0,0,,Where are you keeping her?
+Dialogue: 0,0:14:04.20,0:14:07.52,Default,,0,0,0,,Your Mother did vicious,\Ntreasonous things that night.
+Dialogue: 0,0:14:08.00,0:14:10.56,Default,,0,0,0,,She knew the consequences\Nand accepted them.
+Dialogue: 0,0:14:10.68,0:14:14.12,Default,,0,0,0,,For her treason,\Nshe was banished.
+Dialogue: 0,0:14:14.24,0:14:15.56,Default,,0,0,0,,So she's alive.
+Dialogue: 0,0:14:15.68,0:14:17.68,Default,,0,0,0,,Perhaps.
+Dialogue: 0,0:14:17.80,0:14:21.52,Default,,0,0,0,,Now I realize that banishment\Nis far too merciful a penalty
+Dialogue: 0,0:14:21.64,0:14:23.16,Default,,0,0,0,,for treason.
+Dialogue: 0,0:14:23.28,0:14:26.48,Default,,0,0,0,,Your penalty\Nwill be far steeper.
+Dialogue: 0,0:14:26.60,0:14:29.28,Default,,0,0,0,,♪
+Dialogue: 0,0:14:38.88,0:14:43.76,Default,,0,0,0,,♪
+Dialogue: 0,0:14:46.80,0:14:49.00,Default,,0,0,0,,Sounds like\Nthe fire-bending's back on.
+Dialogue: 0,0:14:52.20,0:14:55.64,Default,,0,0,0,,♪
+Dialogue: 0,0:14:58.28,0:14:59.84,Default,,0,0,0,,Dad's all the way\Nat the end of the hall
+Dialogue: 0,0:14:59.92,0:15:01.68,Default,,0,0,0,,and down the secret stairway\Non the left.
+Dialogue: 0,0:15:01.80,0:15:04.72,Default,,0,0,0,,I'm sure he'll be more\Nthan happy to see you now.
+Dialogue: 0,0:15:04.84,0:15:06.00,Default,,0,0,0,,I fell for it!
+Dialogue: 0,0:15:06.12,0:15:07.80,Default,,0,0,0,,I used up all our time.
+Dialogue: 0,0:15:07.92,0:15:09.60,Default,,0,0,0,,It's not your fault, Sokka.
+Dialogue: 0,0:15:09.72,0:15:11.16,Default,,0,0,0,,Azula was ready for us.
+Dialogue: 0,0:15:11.28,0:15:13.68,Default,,0,0,0,,She had every move planned out.
+Dialogue: 0,0:15:13.80,0:15:15.32,Default,,0,0,0,,And now it's too late.
+Dialogue: 0,0:15:15.44,0:15:17.36,Default,,0,0,0,,Maybe it's not too late.
+Dialogue: 0,0:15:17.48,0:15:20.60,Default,,0,0,0,,The eclipse is over, but I can\Nface the Fire Lord anyway.
+Dialogue: 0,0:15:20.72,0:15:21.68,Default,,0,0,0,,No.
+Dialogue: 0,0:15:21.76,0:15:22.84,Default,,0,0,0,,I don't think\Nthat's a good idea.
+Dialogue: 0,0:15:22.96,0:15:24.24,Default,,0,0,0,,But I'm ready!
+Dialogue: 0,0:15:24.32,0:15:27.56,Default,,0,0,0,,I came here with a job to do,\Nand everyone's counting on me.
+Dialogue: 0,0:15:27.68,0:15:29.68,Default,,0,0,0,,The Fire Lord knew\Nwe were coming this time.
+Dialogue: 0,0:15:29.80,0:15:32.16,Default,,0,0,0,,We thought we had surprise\Non our side, but we didn't.
+Dialogue: 0,0:15:32.28,0:15:33.64,Default,,0,0,0,,It just wasn't our day.
+Dialogue: 0,0:15:33.76,0:15:36.60,Default,,0,0,0,,What we need to do now\Nis go help our friends.
+Dialogue: 0,0:15:36.72,0:15:38.08,Default,,0,0,0,,I guess you guys are right.
+Dialogue: 0,0:15:38.20,0:15:39.48,Default,,0,0,0,,You'll have another chance.
+Dialogue: 0,0:15:39.60,0:15:41.00,Default,,0,0,0,,I know you will.
+Dialogue: 0,0:15:45.84,0:15:47.04,Default,,0,0,0,,What should we do, Hakoda?
+Dialogue: 0,0:15:47.16,0:15:48.76,Default,,0,0,0,,Shouldn't something\Nhave happened by now?
+Dialogue: 0,0:15:48.88,0:15:49.96,Default,,0,0,0,,I don't know.
+Dialogue: 0,0:15:50.08,0:15:51.60,Default,,0,0,0,,But now that the eclipse\Nis over,
+Dialogue: 0,0:15:51.72,0:15:54.96,Default,,0,0,0,,I expect we're going to see\Nsome Firebenders any minute.
+Dialogue: 0,0:15:55.20,0:15:59.16,Default,,0,0,0,,♪
+Dialogue: 0,0:16:03.24,0:16:05.08,Default,,0,0,0,,My own invention.
+Dialogue: 0,0:16:05.40,0:16:06.88,Default,,0,0,0,,This is terrible!
+Dialogue: 0,0:16:07.00,0:16:12.68,Default,,0,0,0,,♪
+Dialogue: 0,0:16:18.40,0:16:19.60,Default,,0,0,0,,They're back!
+Dialogue: 0,0:16:19.72,0:16:25.40,Default,,0,0,0,,♪
+Dialogue: 0,0:16:33.00,0:16:34.40,Default,,0,0,0,,It was all a trap.
+Dialogue: 0,0:16:34.52,0:16:37.16,Default,,0,0,0,,Azula knew we were coming, and\Nshe's plotted out every move.
+Dialogue: 0,0:16:38.00,0:16:40.16,Default,,0,0,0,,We just got to get to the beach\Nas fast as we can.
+Dialogue: 0,0:16:40.36,0:16:41.40,Default,,0,0,0,,If we can make it\Nto the submarines,
+Dialogue: 0,0:16:41.48,0:16:42.80,Default,,0,0,0,,maybe we can get away safely.
+Dialogue: 0,0:16:42.92,0:16:45.28,Default,,0,0,0,,They've got air power,\Nbut so do I!
+Dialogue: 0,0:16:45.40,0:16:47.24,Default,,0,0,0,,♪
+Dialogue: 0,0:16:47.36,0:16:49.24,Default,,0,0,0,,I'm going to do what I can\Nto slow them down.
+Dialogue: 0,0:16:52.16,0:16:53.96,Default,,0,0,0,,Appa, you and I can help, too.
+Dialogue: 0,0:16:54.08,0:16:56.84,Default,,0,0,0,,♪
+Dialogue: 0,0:16:56.96,0:16:59.04,Default,,0,0,0,,Everyone, let's get back\Nto the subs!
+Dialogue: 0,0:16:59.16,0:17:03.76,Default,,0,0,0,,♪
+Dialogue: 0,0:17:23.88,0:17:27.36,Default,,0,0,0,,♪
+Dialogue: 0,0:17:27.48,0:17:28.76,Default,,0,0,0,,We can't keep them all back.
+Dialogue: 0,0:17:28.88,0:17:30.68,Default,,0,0,0,,They're too many of them!
+Dialogue: 0,0:17:30.80,0:17:32.08,Default,,0,0,0,,Let's join the others.
+Dialogue: 0,0:17:32.20,0:17:36.88,Default,,0,0,0,,♪
+Dialogue: 0,0:17:44.08,0:17:45.04,Default,,0,0,0,,Uncle!
+Dialogue: 0,0:17:45.16,0:17:49.92,Default,,0,0,0,,♪
+Dialogue: 0,0:17:50.04,0:17:51.24,Default,,0,0,0,,Where is my Uncle?
+Dialogue: 0,0:17:51.36,0:17:52.60,Default,,0,0,0,,He's gone.
+Dialogue: 0,0:17:52.72,0:17:54.48,Default,,0,0,0,,He busted himself out.
+Dialogue: 0,0:17:54.60,0:17:56.24,Default,,0,0,0,,I--I've never seen\Nanything like it!
+Dialogue: 0,0:17:56.36,0:17:58.72,Default,,0,0,0,,He was like a one man army!
+Dialogue: 0,0:17:58.84,0:18:04.00,Default,,0,0,0,,♪
+Dialogue: 0,0:18:05.84,0:18:06.96,Default,,0,0,0,,Try and find cover!
+Dialogue: 0,0:18:07.08,0:18:08.56,Default,,0,0,0,,I think we're about\Nto see some bombs.
+Dialogue: 0,0:18:08.68,0:18:13.16,Default,,0,0,0,,♪
+Dialogue: 0,0:18:19.96,0:18:21.72,Default,,0,0,0,,♪
+Dialogue: 0,0:18:27.56,0:18:30.24,Default,,0,0,0,,Why aren't they turning around\Nto attack us again?
+Dialogue: 0,0:18:30.80,0:18:33.00,Default,,0,0,0,,They're headed for the beach.
+Dialogue: 0,0:18:33.12,0:18:34.72,Default,,0,0,0,,They're going to destroy\Nthe submarines!
+Dialogue: 0,0:18:34.84,0:18:36.28,Default,,0,0,0,,How are we all\Ngoing to escape?
+Dialogue: 0,0:18:36.40,0:18:38.04,Default,,0,0,0,,We're not.
+Dialogue: 0,0:18:38.48,0:18:40.68,Default,,0,0,0,,Then our only choice\Nis to stand and fight.
+Dialogue: 0,0:18:40.80,0:18:43.44,Default,,0,0,0,,We have the Avatar,\Nwe could still win!
+Dialogue: 0,0:18:43.56,0:18:47.28,Default,,0,0,0,,Yes, with the Avatar we could\Nstill win on another day.
+Dialogue: 0,0:18:47.40,0:18:48.80,Default,,0,0,0,,You kids have to leave.
+Dialogue: 0,0:18:48.92,0:18:50.84,Default,,0,0,0,,You have to escape\Non Appa together.
+Dialogue: 0,0:18:50.96,0:18:51.92,Default,,0,0,0,,What?
+Dialogue: 0,0:18:52.04,0:18:53.56,Default,,0,0,0,,We can't leave you behind.
+Dialogue: 0,0:18:53.68,0:18:55.72,Default,,0,0,0,,We won't leave anyone behind.
+Dialogue: 0,0:18:55.84,0:18:57.88,Default,,0,0,0,,You're our only chance\Nin the long run.
+Dialogue: 0,0:18:58.00,0:19:00.48,Default,,0,0,0,,You and Sokka have to go\Nwith Aang somewhere safe.
+Dialogue: 0,0:19:00.60,0:19:02.80,Default,,0,0,0,,It's the only way\Nto keep hope alive.
+Dialogue: 0,0:19:02.92,0:19:05.20,Default,,0,0,0,,The youngest of our group\Nshould go with you.
+Dialogue: 0,0:19:05.32,0:19:07.84,Default,,0,0,0,,The adults will stay behind\Nand surrender.
+Dialogue: 0,0:19:07.96,0:19:11.76,Default,,0,0,0,,We'll be prisoners, but we'll\Nall survive this battle.
+Dialogue: 0,0:19:11.88,0:19:14.88,Default,,0,0,0,,I've got some experience\Nwith the Fire Nation prisons.
+Dialogue: 0,0:19:15.00,0:19:17.56,Default,,0,0,0,,It's not going to be easy,\Nbut we'll get by.
+Dialogue: 0,0:19:17.68,0:19:18.80,Default,,0,0,0,,They're at the beach already!
+Dialogue: 0,0:19:19.12,0:19:23.52,Default,,0,0,0,,♪
+Dialogue: 0,0:19:45.72,0:19:50.96,Default,,0,0,0,,♪
+Dialogue: 0,0:19:57.80,0:19:58.96,Default,,0,0,0,,Bye, son.
+Dialogue: 0,0:19:59.08,0:20:00.32,Default,,0,0,0,,Bye, Dad.
+Dialogue: 0,0:20:00.44,0:20:02.12,Default,,0,0,0,,I'm really proud of you.
+Dialogue: 0,0:20:02.24,0:20:05.28,Default,,0,0,0,,♪
+Dialogue: 0,0:20:05.40,0:20:07.64,Default,,0,0,0,,I'll miss you, Pipsqueak.
+Dialogue: 0,0:20:07.76,0:20:09.24,Default,,0,0,0,,Take care, The Duke.
+Dialogue: 0,0:20:11.28,0:20:12.64,Default,,0,0,0,,We'll be back for you, Dad.
+Dialogue: 0,0:20:12.76,0:20:14.72,Default,,0,0,0,,If we don't escape\Non our own first.
+Dialogue: 0,0:20:14.84,0:20:17.88,Default,,0,0,0,,♪
+Dialogue: 0,0:20:18.00,0:20:21.20,Default,,0,0,0,,We lost today,\Nbut we've never been this close.
+Dialogue: 0,0:20:21.32,0:20:24.52,Default,,0,0,0,,We tasted victory,\Nand that counts for something.
+Dialogue: 0,0:20:24.64,0:20:26.44,Default,,0,0,0,,We'll miss you, Dad.
+Dialogue: 0,0:20:27.72,0:20:28.72,Default,,0,0,0,,Bye, Dad.
+Dialogue: 0,0:20:28.96,0:20:30.68,Default,,0,0,0,,We won't be apart\Nfor too long this time.
+Dialogue: 0,0:20:30.80,0:20:32.32,Default,,0,0,0,,I promise.
+Dialogue: 0,0:20:32.44,0:20:38.12,Default,,0,0,0,,♪
+Dialogue: 0,0:20:42.40,0:20:45.96,Default,,0,0,0,,Thank you all for being\Nso brave and so strong.
+Dialogue: 0,0:20:46.08,0:20:47.52,Default,,0,0,0,,I'm going to make this\Nup to you.
+Dialogue: 0,0:20:54.92,0:20:59.40,Default,,0,0,0,,♪
+Dialogue: 0,0:21:03.92,0:21:05.28,Default,,0,0,0,,Should we follow them,\NPrincess?
+Dialogue: 0,0:21:05.40,0:21:07.28,Default,,0,0,0,,No. They're too fast.
+Dialogue: 0,0:21:07.40,0:21:09.48,Default,,0,0,0,,It doesn't matter,\Nthey'll be back.
+Dialogue: 0,0:21:09.60,0:21:12.68,Default,,0,0,0,,♪
+Dialogue: 0,0:21:12.80,0:21:14.28,Default,,0,0,0,,I know just the place\Nfor us to go
+Dialogue: 0,0:21:14.36,0:21:15.68,Default,,0,0,0,,where we'll be safe for a while.
+Dialogue: 0,0:21:15.80,0:21:17.20,Default,,0,0,0,,The Western Air Temple.
+Dialogue: 0,0:21:21.48,0:21:26.72,Default,,0,0,0,,♪
+Dialogue: 0,0:21:46.76,0:22:15.12,Default,,0,0,0,,♪
